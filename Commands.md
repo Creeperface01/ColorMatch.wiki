@@ -1,3 +1,3 @@
 **List of all commands:**
 
-* /cm join
+> /cm join
