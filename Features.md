@@ -1,4 +1,4 @@
-******Current features:******
+**Current features:**
 
 - multi language support
 - multi arena support
