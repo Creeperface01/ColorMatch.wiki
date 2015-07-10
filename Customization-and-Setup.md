@@ -29,7 +29,7 @@ after this you are in setup mode and now you must send setup commands without "/
 
 > world [world name] - Set Arena world
 
-> statusline [line (1-4)] [text] - Set status line you can use variables: 
+> statusline [line (1-4)] [text] - Set status line you can use variables:
                                                                           %alive = amount of in-game players
                                                                           %dead = amount of dead players
                                                                           %status = game status
